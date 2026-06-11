@@ -2,7 +2,9 @@
 
 LyCanvas Flow 是一个面向短剧前期创作的画布式分镜图工具 demo。它把“拆剧本”放在创作流程的第一步，帮助创作者先梳理剧情、场景、角色、镜头和台词，再在同一个画布里继续生成参考图、组合分镜、切割单帧并导出素材。
 
-![LyCanvas Flow 亮色主题截图](docs/lycanvas-flow-light.png)
+## 效果展示
+
+![LyCanvas Flow 效果展示](docs/lycanvas-flow-light.png)
 
 ## 核心功能
 
